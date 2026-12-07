@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-quantity.webp?v=1" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-quantity.webp?v=2" /></a>
 </p>
 
 <h4 align="center">Lara-zeus Quantity the Input Number component, with user-friendly increment and decrement controls.</h4>
