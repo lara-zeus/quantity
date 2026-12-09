@@ -2,6 +2,16 @@
 
 All notable changes to `Quantity` will be documented in this file
 
+## 3.1.2 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/53
+* Bump esbuild from 0.19.12 to 0.28.2 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/54
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/55
+
+**Full Changelog**: https://github.com/lara-zeus/quantity/compare/3.1.1...3.1.2
+
 ## 3.0.2 - 2026-06-05
 
 ### What's Changed
