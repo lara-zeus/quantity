@@ -2,13 +2,25 @@
 
 All notable changes to `Quantity` will be documented in this file
 
+## 3.1.3 - 2026-12-30
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/quantity/pull/58
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/57
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/56
+* Bump shivammathur/setup-php from 2.40.0 to 2.41.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/59
+* fix: pass step attribute to numeric input and add Pest tests by @atmonshi in https://github.com/lara-zeus/quantity/pull/60
+
+**Full Changelog**: https://github.com/lara-zeus/quantity/compare/3.1.2...3.1.3
+
 ## 3.1.2 - 2026-12-09
 
 ### What's Changed
 
-* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/53
-* Bump esbuild from 0.19.12 to 0.28.2 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/54
-* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/55
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/53
+* Bump esbuild from 0.19.12 to 0.28.2 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/54
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/55
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/3.1.1...3.1.2
 
@@ -17,8 +29,8 @@ All notable changes to `Quantity` will be documented in this file
 ### What's Changed
 
 * chore: align docs structure and cleanup by @atmonshi in https://github.com/lara-zeus/quantity/pull/41
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/40
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/38
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/40
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/38
 * delay live update for increment  and decrement by @atmonshi in https://github.com/lara-zeus/quantity/pull/42
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/3.0.1...3.0.2
@@ -27,11 +39,11 @@ All notable changes to `Quantity` will be documented in this file
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/25
-* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/29
-* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/30
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/28
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/31
+* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/25
+* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/29
+* Bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/30
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/28
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/31
 * Update quantity.blade.php by @atmonshi in https://github.com/lara-zeus/quantity/pull/37
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/1.0.10...1.0.11
@@ -40,7 +52,7 @@ All notable changes to `Quantity` will be documented in this file
 
 ### What's Changed
 
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/33
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/33
 * support extra attributes by @atmonshi in https://github.com/lara-zeus/quantity/pull/36
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/3.0.0...3.0.1
@@ -49,8 +61,8 @@ All notable changes to `Quantity` will be documented in this file
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/34
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/33
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/34
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/33
 * support extra attributes by @atmonshi in https://github.com/lara-zeus/quantity/pull/36
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/2.0.1...2.0.2
@@ -61,7 +73,7 @@ All notable changes to `Quantity` will be documented in this file
 
 support filament 5
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/34
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/34
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/2.0.1...3.0.0
 
@@ -69,11 +81,11 @@ support filament 5
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/25
-* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/29
-* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/30
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/28
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/lara-zeus/quantity/pull/31
+* Bump dependabot/fetch-metadata from 2.3.0 to 2.4.0 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/25
+* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/29
+* Bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/30
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/28
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/lara-zeus/quantity/pull/31
 
 **Full Changelog**: https://github.com/lara-zeus/quantity/compare/2.0.0...2.0.1
 
