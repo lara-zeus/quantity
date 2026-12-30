@@ -10,6 +10,7 @@
     $isDisabled = $isDisabled();
     $getMaxValue = $getMaxValue();
     $getMinValue = $getMinValue();
+    $getStep = $getStep();
     $getSteps = $getSteps();
 
     $isPrefixInline = $isPrefixInline();
@@ -134,6 +135,7 @@
                                     'min' => $getMinValue,
                                     'readonly' => $isReadOnly(),
                                     'required' => $isRequired(),
+                                    'step' => $getStep,
                                     'type' => 'number',
                                     'x-ref' => 'input',
                                     'x-on:input' => 'state = $event.target.value',

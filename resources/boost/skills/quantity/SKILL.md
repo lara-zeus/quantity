@@ -46,6 +46,6 @@ Quantity::make('amount_number')
 Because `Quantity` extends `Filament\Forms\Components\TextInput`, standard methods like `->live(debounce: 500)`, `->prefix()`, `->suffix()`, `->inlineLabel()`, `->disabled()`, and `->readOnly()` work as expected.
 
 ## Common Pitfalls / Anti-Patterns
-- **Calling `->step()` instead of `->steps()`**: The package's Alpine increment/decrement logic uses `steps(int|float|Closure $interval)`; `->step()` only sets the HTML attribute on the underlying input.
+- **Calling `->step()` instead of `->steps()`**: The package's Alpine increment/decrement logic uses `steps(int|float|Closure $interval)`; `->step()` only controls the HTML `step` attribute (validation) on the underlying `<input type="number">` (defaults to `'any'` via `->numeric()`).
 - **Negative values without `->minValue()`**: The Blade view defaults Alpine's `minValue` to `0` (`{{ $getMinValue ?? 0 }}`) and `maxValue` to `1000000`, so decrementing below `0` is blocked unless `->minValue(...)` is explicitly set to a negative value.
 - **Heading vs Label**: `->heading(...)` renders a secondary `<label>` inside the input wrapper above the number; `->label(...)` controls the outer Filament field label.
